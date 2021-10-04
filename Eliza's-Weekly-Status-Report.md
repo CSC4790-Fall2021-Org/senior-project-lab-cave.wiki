@@ -1,3 +1,22 @@
+## 10.01.2021
+
+Last Week: 
+- learned how to use laser scanner with Dr. Klassner and Andrew 
+- visited chemistry lab
+- split up vizard topics to learn 
+- lab safety website
+- created lab scanning checklist 
+- found chem object models on unity store 
+
+Next Week: 
+- scan chemistry lab 
+- learn 3d sounds on vizard 
+- learn 3d text on vizard 
+- learn prompting for info on vizard 
+
+Blockers: 
+- waiting until Wednesday to scan when chemistry labs are not in use 
+
 ## 09.24.2021
 
 Last Week: 
@@ -12,6 +31,7 @@ Next Week:
 
 Blockers: 
 - none at the moment
+
 
 ## 09.10.2021
 

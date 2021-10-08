@@ -1,3 +1,18 @@
+## 10.08.2021
+
+Last Week: 
+- scanned chemistry lab 
+
+Next Week: 
+- learn 3d sounds on vizard 
+- learn 3d text on vizard 
+- learn prompting for info on vizard 
+- edit scans to made 3D model
+
+Blockers: 
+- editing the scans can only be done on technology in the CEET lab 
+- currently having a wonderful fall break in Vegas then Chicago 
+
 ## 10.01.2021
 
 Last Week: 

@@ -1,3 +1,13 @@
+## 10.22.2021
+Last week: 
+- learned proximity sensors on vizard 
+- learned 3D text on vizard 
+- learn 3D sounds on vizard 
+
+Next week: 
+- edit scans on scene in CEET lab 
+- apply Vizard concepts to chem lab model 
+
 ## 10.08.2021
 
 Last Week: 

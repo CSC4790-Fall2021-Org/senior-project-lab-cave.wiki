@@ -1,3 +1,10 @@
+## 10.29.2021
+Last week: 
+- edited scans in SCENE
+
+Next week: 
+- apply Vizard concepts to chem lab model 
+
 ## 10.22.2021
 Last week: 
 - learned proximity sensors on vizard 

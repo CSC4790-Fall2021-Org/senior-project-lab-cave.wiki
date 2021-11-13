@@ -1,3 +1,17 @@
+## 11.12.2021
+Last week: 
+- created panos, meshes, and point clouds
+- tested ^ in cave and got a working lab model 
+- put safety features in panoramic lab 
+
+Next week: 
+- transfer code from panoramic sphere to point cloud 
+- use joystick instead of computer mouse 
+- test code in cave 
+
+Blockers: 
+- none 
+
 ## 10.29.2021
 Last week: 
 - edited scans in SCENE

@@ -1,3 +1,22 @@
+## 11.19.2021
+Last week: 
+- placed orbs with proximity sensors in lab model 
+- partial fly stick functionality instead of mouse 
+- a lot of testing done in the CAVE 
+- working proximity sensors that update viewpoint and whiteboard 
+- completed working code for computer usage 
+
+Next week: 
+- continue testing in cave 
+- figure out how to use fly stick/hand as proximity sensor target instead of glasses/mainView
+- get working next/back buttons 
+- figure out how to use buttons on flystick 
+- implement what to wear, procedure, and quiz with CAVE/flystick functionality 
+- update equipment slides for better readability in the CAVE 
+
+Blockers: 
+- will not be able to test in CAVE during break 
+
 ## 11.12.2021
 Last week: 
 - created panos, meshes, and point clouds
